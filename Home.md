@@ -1,9 +1,10 @@
 
 # Warning
- This is a Generative AI generated wiki documents which are subjected to refinement in multiple iteration. This document may contain hallucination and incorrect facts. We are using this document for build the prototype and coding framework for early versions only. The true final form is the well structured and refined manuscripts which are published in the peer reviewed journals.
+
+This is a Generative AI generated wiki documents which are subjected to refinement in multiple iteration. This document may contain hallucination and incorrect facts. We are using this document for building the prototype and coding framework for early versions only. The true final form is the well structured and refined manuscript which will be published in the peer reviewed journals.
 
 
-## 🧠 **Core Agent Group for MARL-PTM**
+## **Core Agent Group for MARL-PTM**
 
 These agents are **biologically distinct**, **non-redundant**, and **directly contribute to reinforcement learning dynamics**. This group reflects the minimum viable yet powerful set for multimodal PTM prediction.
 
@@ -21,13 +22,13 @@ We intentionally drop auxiliary agents (like co-evolution, domain shift, or LLM)
 
 ---
 
-## 📐 Next Step: Outline of the Refined Project
+## Outline of the Refined Project
 
 Let’s now prepare the outline of the project based on this refined architecture.
 
 ---
 
-### 🧬 **MARL-PTM (v2) Project Outline**
+### **MARL-PTM (v2) Project Outline**
 
 #### **1. Introduction**
 
