@@ -1,7 +1,7 @@
 
 # Warning
 
-This is a Generative AI generated wiki documents which are subjected to refinement in multiple iteration. This document may contain hallucination and incorrect facts. We are using this document for building the prototype and coding framework for early versions only. The true final form is the well structured and refined manuscript which will be published in the peer reviewed journals.
+This is a Generative AI generated wiki documents which are subjected to refinement in multiple iterations. This document may contain hallucination and incorrect facts. We are using this document for building the prototype and coding framework for early versions only. The true final form is the well structured and refined manuscript which will be published in the peer reviewed journals.
 
 
 ## **Core Agent Group for MARL-PTM**
